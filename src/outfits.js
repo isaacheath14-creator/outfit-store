@@ -16,15 +16,15 @@
 const outfits = [
   {
     id: 1,
-    name: "City Sleek",
+    name: "Ami paris",
     vibe: "Smart Casual",
-    image: "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=600&q=80",
+    image: "https://i.postimg.cc/W3hYZLJP/image-4.webp,
     items: [
       {
         name: "Structured Wool Overcoat",
-        brand: "COS",
-        price: "£175",
-        link: "https://your-affiliate-link.com",
+        brand: "Ami",
+        price: "400",
+        link: "https://www.amiparis.com/en-ie/products/blue-wool-and-cotton-crewneck-ami-de-coeur-sweater-uks859kn0156a116",
         emoji: "🧥",
       },
       {
