@@ -18,7 +18,7 @@ const outfits = [
     id: 1,
     name: "Ami paris",
     vibe: "Smart Casual",
-    image: "https://i.postimg.cc/W3hYZLJP/image-4.webp,
+    image:"https://i.postimg.cc/W3hYZLJP/image-4.webp",
     items: [
       {
         name: "Structured Wool Overcoat",
